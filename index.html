@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to the Nookambica Temple in Anakapalli. Experience the divine grace of Sri Nookambika Ammavaru. Information on darshan, timings, history, and the famous Nookambika Jatara.">
+    <title>Sri Nookambika Ammavari Temple | Anakapalli</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Temporary Uploader for User Custom Images -->
+    <div id="imageUploaderPanel" style="position: fixed; z-index: 9999; top: 10px; left: 50%; transform: translateX(-50%); background: #fff; padding: 15px 30px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); text-align: center; border: 3px solid #ffb300;">
+        <h3 style="margin-bottom: 10px; color: #c62828;">Setup Your Real Images!</h3>
+        <p style="margin-bottom: 15px; font-size: 0.9rem;">Click below to load the Ammavaru screenshot you sent to the AI directly into the Hero Section.</p>
+        <input type="file" id="heroFileInput" accept="image/*" style="display:none;">
+        <button onclick="document.getElementById('heroFileInput').click()" class="btn btn-secondary">Upload Hero Image</button>
+        <button id="hidePanelBtn" onclick="document.getElementById('imageUploaderPanel').style.display='none'" class="btn btn-outline" style="margin-top: 10px; display:block; width: 100%;">Hide Panel</button>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">
+                    <h1>Sri Nookambika</h1>
+                    <span>Ammavari Temple</span>
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#darshan">Darshan</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#events">Festivals</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="donate-btn">Donate <i class="fas fa-hand-holding-heart"></i></button>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <!-- Using the Goddess Nookambika image for hero background -->
+        <img src="images/hero.jpg" alt="Goddess Nookambika Amma Thalli" class="hero-bg" onerror="this.src='https://images.unsplash.com/photo-1590333061699-b13daade23a2?auto=format&fit=crop&w=1920&q=80'">
+        <div class="hero-content">
+            <span class="divine-tag">Divine Grace of</span>
+            <h2 class="hero-title">Sri Nookambika Ammavaru</h2>
+            <p class="hero-subtitle">Experience spirituality and peace at the historic temple of Anakapalli.</p>
+            <div class="hero-actions">
+                <a href="#darshan" class="btn btn-primary">Darshan Timings</a>
+                <a href="#events" class="btn btn-secondary">Upcoming Festivals</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-badge">History & Significance</div>
+                    <h2 class="section-title">The Sacred Abode of Ammavaru</h2>
+                    <p>The Sri Nookambika Ammavari Temple, located in Anakapalli, Andhra Pradesh, is a renowned and ancient shrine dedicated to the powerful Goddess Nookambika. Originally built by the Kings of the Kakatiya Dynasty, the temple holds immense spiritual significance for millions of devotees.</p>
+                    <p>Devotees believe that Ammavaru is the protector of the region, blessing families with health, prosperity, and warding off evil forces. The atmosphere here is deeply serene, allowing visitors to connect with the divine. The beautiful architecture and vibrant rituals reflect the rich cultural heritage of South India.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-om"></i> Over 400 Years of History</li>
+                        <li><i class="fas fa-om"></i> Miraculous Deity</li>
+                        <li><i class="fas fa-om"></i> Located just 40km from Visakhapatnam</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <!-- Using the temple gopuram image for about section -->
+                    <img src="images/gopuram.jpg" alt="Nookambica Temple Gopuram" class="parallax-img" onerror="this.src='https://images.unsplash.com/photo-1549487959-1e351faff5dd?auto=format&fit=crop&w=1000&q=80'">
+                    <div class="decorative-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Darshan & Timings -->
+    <section id="darshan" class="darshan section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">Plan Your Visit</div>
+                <h2 class="section-title text-light">Darshan & Timings</h2>
+                <p class="text-light">The temple is open every day. Special rituals are performed on Tuesdays and Sundays.</p>
+            </div>
+            
+            <div class="timings-grid">
+                <div class="timing-card">
+                    <div class="timer-icon"><i class="fas fa-sun"></i></div>
+                    <h3>Morning</h3>
+                    <ul class="time-list">
+                        <li><span>Suprabhatam & Abhishekam</span> <span>5:00 AM - 6:30 AM</span></li>
+                        <li><span>Sarva Darshanam</span> <span>6:30 AM - 12:30 PM</span></li>
+                        <li><span>Maha Mangala Harathi</span> <span>12:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="timing-card highlight">
+                    <div class="timer-icon"><i class="fas fa-star"></i></div>
+                    <h3>Special Days</h3>
+                    <p class="special-note">Tuesdays and Sundays attract the most devotees. Special pujas and alankarams are performed.</p>
+                    <div class="special-timings">
+                        <span>Continuous Darshan</span>
+                        <strong>5:00 AM - 9:00 PM</strong>
+                    </div>
+                </div>
+                <div class="timing-card">
+                    <div class="timer-icon"><i class="fas fa-moon"></i></div>
+                    <h3>Evening</h3>
+                    <ul class="time-list">
+                        <li><span>Temple Reopens</span> <span>3:00 PM</span></li>
+                        <li><span>Sarva Darshanam</span> <span>3:00 PM - 8:30 PM</span></li>
+                        <li><span>Maha Harathi & Closing</span> <span>8:30 PM - 9:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">Divine Glimpses</div>
+                <h2 class="section-title">Temple Gallery</h2>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="temple">Temple Views</button>
+                <button class="filter-btn" data-filter="festivals">Festivals</button>
+                <button class="filter-btn" data-filter="events">Events & Decor</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item temple">
+                    <img src="images/gopuram.jpg" alt="Gopuram Exterior" onerror="this.src='https://images.unsplash.com/photo-1549487959-1e351faff5dd?auto=format&fit=crop&w=1000&q=80'">
+                    <div class="gallery-overlay">
+                        <span>Magnificent Gopuram</span>
+                    </div>
+                </div>
+                <div class="gallery-item festivals">
+                    <img src="images/hero.jpg" alt="Ammavaru Alankaram" onerror="this.src='https://images.unsplash.com/photo-1590333061699-b13daade23a2?auto=format&fit=crop&w=1920&q=80'">
+                    <div class="gallery-overlay">
+                        <span>Ammavaru Alankaram</span>
+                    </div>
+                </div>
+                <div class="gallery-item events">
+                    <img src="images/decor.jpg" alt="Peacock Decor" onerror="this.src='https://images.unsplash.com/photo-1590333061642-1e351faff5dd?auto=format&fit=crop&w=1000&q=80'">
+                    <div class="gallery-overlay">
+                        <span>Festive Peacock Decorations</span>
+                    </div>
+                </div>
+                <div class="gallery-item events">
+                    <img src="images/decor.jpg" alt="Floral Garlands" onerror="this.src='https://images.unsplash.com/photo-1590333061642-1e351faff5dd?auto=format&fit=crop&w=1000&q=80'">
+                    <div class="gallery-overlay">
+                        <span>Beautiful Floral Decorations</span>
+                    </div>
+                </div>
+                <!-- Additional Placeholder Images -->
+                <div class="gallery-item temple">
+                    <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=500&q=80" alt="Temple Architecture">
+                    <div class="gallery-overlay">
+                        <span>Architecture Details</span>
+                    </div>
+                </div>
+                <div class="gallery-item festivals">
+                    <img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=500&q=80" alt="Jatara Crowd">
+                    <div class="gallery-overlay">
+                        <span>Devotees during Jatara</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events & Festivals -->
+    <section id="events" class="events section-padding">
+        <div class="container">
+            <div class="events-container">
+                <div class="event-content">
+                    <div class="section-badge">Grand Celebrations</div>
+                    <h2 class="section-title">Sri Nookambika Ammavari Jatara</h2>
+                    <p class="lead-text">The biggest event of the year, bringing millions of devotees to Anakapalli.</p>
+                    <p>The annual Nookambika Jatara is celebrated with immense fervor beginning one day before the Telugu New Year (Ugadi), known as "Kotha Amavasya". The temple town is adorned with lights, flowers, and festive joy.</p>
+                    <p>Devotees wait in long queues for miles to catch a glimpse of the Goddess and offer their prayers. Traditional music, chariot pulling (Rathotsavam), and elaborate alankarams to the deity are the highlights of the month-long festivities.</p>
+                    <a href="#" class="btn btn-outline" style="margin-top: 20px;">View Full Schedule</a>
+                </div>
+                <div class="event-image-stack">
+                    <img src="images/decor.jpg" alt="Garlands Decor" class="img-back" onerror="this.src='https://images.unsplash.com/photo-1590333061642-1e351faff5dd?auto=format&fit=crop&w=1000&q=80'">
+                    <img src="images/gopuram.jpg" alt="Peacock Decor" class="img-front" onerror="this.src='https://images.unsplash.com/photo-1549487959-1e351faff5dd?auto=format&fit=crop&w=1000&q=80'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">Get in Touch</div>
+                <h2 class="section-title">Contact & Location</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Temple Location</h4>
+                            <p>Sri Nookambika Ammavari Temple,<br>Gavarapalem, Anakapalli,<br>Andhra Pradesh 531002, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 (08924) 222000 (Demo)</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@nookambicatemple.org</p>
+                        </div>
+                    </div>
+                    
+                    <div class="donation-box">
+                        <h4>Make a Donation</h4>
+                        <p>Contribute to temple development and Nitya Annadanam schemes.</p>
+                        <form class="simple-form" onsubmit="event.preventDefault(); alert('Donation gateway integration pending.');">
+                            <input type="number" placeholder="Amount (₹)" required>
+                            <button type="submit" class="btn btn-primary">Donate Now</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <!-- Google Maps Embed for Anakapalli Nookambica Temple -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15201.0!2d83.0039!3d17.6896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a39121c97a8ddff%3A0x7d93ae67b07542d9!2sSri%20Nookambica%20Ammavari%20Temple!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col brand-col">
+                        <h2>Sri Nookambika</h2>
+                        <p>Anakapalli's sacred ancient temple, preserving spiritual heritage and devotion for centuries.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Temple</a></li>
+                            <li><a href="#darshan">Timings & Pooja</a></li>
+                            <li><a href="#events">Jatara Details</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="#">Online Pooja Booking</a></li>
+                            <li><a href="#">Nitya Annadanam</a></li>
+                            <li><a href="#">Saswata Pooja</a></li>
+                            <li><a href="#">Volunteer Registration</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Sri Nookambika Ammavari Temple, Anakapalli. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
